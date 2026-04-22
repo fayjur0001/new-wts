@@ -1,0 +1,220 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 80px 80px 100px;
+  min-height: 420px;
+  background: #fff;
+  overflow: hidden;
+  gap: 40px;
+}
+
+/* ---- Blobs ---- */
+.blob {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+}
+.blobOrange {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, #f5a623, #ff6f00);
+  top: 80px;
+  left: -40px;
+  opacity: 0.85;
+  border-radius: 60% 40% 55% 45%;
+}
+.blobBlue {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #29b6f6, #0288d1);
+  top: 60px;
+  right: 30px;
+  opacity: 0.8;
+  border-radius: 45% 55% 40% 60%;
+}
+
+/* ---- Left ---- */
+.heroLeft {
+  flex: 1 1 0;          /* flex-grow, flex-shrink, flex-basis সব ঠিক */
+  min-width: 0;         /* overflow ঠেকাতে গুরুত্বপূর্ণ */
+  z-index: 1;
+  max-width: 480px;
+}
+.heroHeading {
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 14px;
+  font-family: "Poppins", sans-serif;
+  word-break: break-word; /* long word overflow ঠেকায় */
+}
+.colorPurple { color: #7b2ff7; }
+.colorBlue   { color: #1976d2; }
+.colorOrange { color: #f5a623; }
+.colorGreen  { color: #43a047; }
+.colorRed    { color: #e53935; }
+.dot         { color: #333; font-weight: 400; }
+
+.heroSub {
+  font-style: italic;
+  font-size: 1rem;
+  color: #555;
+  margin: 0 0 28px;
+  letter-spacing: 0.5px;
+}
+.heroBtns {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.btnOrange {
+  background: #f5a623;
+  color: #fff;
+  border-radius: 30px;
+  padding: 12px 28px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  -webkit-appearance: none;
+}
+.btnOrange:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(245, 166, 35, 0.4);
+}
+.btnOutline {
+  background: transparent;
+  color: #29b6f6;
+  border: 2px solid #29b6f6;
+  border-radius: 30px;
+  padding: 11px 28px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+  -webkit-appearance: none;
+}
+.btnOutline:hover {
+  background-color: #29b6f6;
+  color: #fff;
+}
+
+/* ---- Right ---- */
+.heroRight {
+  flex: 0 0 auto;        /* shrink করবে না, fixed size রাখবে */
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.portfolioGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 6px;
+  width: 320px;
+  height: 260px;
+  transform: perspective(600px) rotateY(-6deg);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.portfolioCell {
+  background: linear-gradient(135deg, #e0e0e0, #f5f5f5);
+  border-radius: 3px;
+}
+
+/* ---- Large Laptop (1024px–1200px) — নতুন breakpoint ---- */
+@media (max-width: 1100px) {
+  .hero {
+    padding: 60px 48px;
+    gap: 32px;
+  }
+  .heroHeading {
+    font-size: 2.2rem;
+  }
+  .portfolioGrid {
+    width: 280px;
+    height: 230px;
+  }
+}
+
+/* ---- Tablet / Minimized Laptop (700px–900px) ---- */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    padding: 50px 32px;
+    gap: 40px;
+    text-align: center;
+  }
+  .heroLeft {
+    max-width: 100%;
+  }
+  .heroBtns {
+    justify-content: center;
+  }
+  .heroHeading {
+    font-size: 2rem;
+  }
+  .heroRight {
+    flex: 0 0 auto;
+    width: 100%;
+  }
+  .portfolioGrid {
+    width: 260px;
+    height: 210px;
+  }
+}
+
+/* ---- Small Tablet (600px–700px) — নতুন breakpoint ---- */
+@media (max-width: 700px) {
+  .hero {
+    padding: 44px 24px;
+    gap: 36px;
+  }
+  .heroHeading {
+    font-size: 1.8rem;
+  }
+  .portfolioGrid {
+    width: 240px;
+    height: 195px;
+  }
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 480px) {
+  .hero {
+    padding: 36px 20px;
+    gap: 32px;
+  }
+  .heroHeading {
+    font-size: 1.6rem;
+  }
+  .heroSub {
+    font-size: 0.9rem;
+  }
+  .portfolioGrid {
+    width: 220px;
+    height: 180px;
+  }
+  .btnOrange,
+  .btnOutline {
+    padding: 10px 22px;
+    font-size: 0.8rem;
+  }
+}
+
+/* ---- Very Small Mobile ---- */
+@media (max-width: 360px) {
+  .heroHeading {
+    font-size: 1.4rem;
+  }
+  .portfolioGrid {
+    width: 190px;
+    height: 155px;
+  }
+}

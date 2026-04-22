@@ -1,0 +1,42 @@
+.announcementBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #f5a623, #e91e8c, #29b6f6);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 6px 24px;
+  gap: 10px;
+}
+
+.annLeft,
+.annCenter,
+.annRight {
+  flex: 1;
+}
+
+.annCenter { text-align: center; }
+.annRight  { text-align: right; }
+
+@media (max-width: 900px) {
+  .announcementBar {
+    flex-direction: column;
+    gap: 3px;
+    font-size: 0.72rem;
+    padding: 8px 16px;
+  }
+  .annLeft,
+  .annCenter,
+  .annRight {
+    flex: unset;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .announcementBar {
+    font-size: 0.68rem;
+    padding: 6px 12px;
+  }
+}

@@ -1,0 +1,189 @@
+.footer {
+  background: linear-gradient(135deg, #e8417a 0%, #c2185b 30%, #1a9bb5 70%, #00bcd4 100%);
+  color: #fff;
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  width: 100%;
+}
+
+/* ---- Inner ---- */
+.footerInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px 20px 30px;
+  gap: 20px;
+}
+
+/* ---- Logo ---- */
+.logoWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.logo {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.25));
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* ---- Social icons ---- */
+.socialWrapper {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.socialIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 6px;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  /* Safari tap fix */
+  -webkit-tap-highlight-color: transparent;
+}
+
+.socialIcon:hover {
+  background-color: rgba(255, 255, 255, 0.45);
+  transform: translateY(-2px);
+}
+
+/* ---- Email ---- */
+.email {
+  font-size: 0.95rem;
+  color: #fff;
+  letter-spacing: 0.3px;
+  margin: 0;
+  text-align: center;
+}
+
+.email a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.email a:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+/* ---- Nav ---- */
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  padding: 0 10px;
+  margin-top: 4px;
+}
+
+.navItem {
+  display: inline-flex;
+  align-items: center;
+}
+
+.navLink {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding: 4px 8px;
+  letter-spacing: 0.2px;
+  transition: opacity 0.2s ease;
+}
+
+.navLink:hover {
+  opacity: 0.75;
+  text-decoration: underline;
+}
+
+.separator {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.85rem;
+  margin: 0 2px;
+}
+
+/* ---- Copyright ---- */
+.copyright {
+  background: rgba(0, 0, 0, 0.15);
+  width: 100%;
+  text-align: center;
+  padding: 16px 20px;
+  box-sizing: border-box;
+}
+
+.copyright p {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 auto;
+  line-height: 1.6;
+  max-width: 700px;
+}
+
+/* ---- CTA ---- */
+.cta {
+  background: #f5f5f5;
+  width: 100%;
+  text-align: center;
+  padding: 14px 20px;
+  box-sizing: border-box;
+}
+
+.cta p {
+  font-size: 0.9rem;
+  color: #444;
+  font-weight: 500;
+  margin: 0;
+  letter-spacing: 0.2px;
+}
+
+/* ---- Tablet ---- */
+@media (max-width: 900px) {
+  .footerInner {
+    padding: 40px 20px 24px;
+    gap: 16px;
+  }
+  .logo {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+/* ---- Mobile ---- */
+@media (max-width: 480px) {
+  .logo {
+    width: 120px;
+    height: 120px;
+  }
+  .navLink {
+    font-size: 0.8rem;
+    padding: 3px 5px;
+  }
+  .copyright p {
+    font-size: 0.7rem;
+  }
+  .email {
+    font-size: 0.85rem;
+  }
+  .cta p {
+    font-size: 0.82rem;
+  }
+}

@@ -1,0 +1,43 @@
+.clientsSection {
+  padding: 60px 80px;
+  background: #fff;
+  border-top: 1px solid #f0f0f0;
+}
+
+.clientsTitle {
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 36px;
+}
+
+.clientsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+}
+
+.clientLogo {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px 18px;
+  min-width: 100px;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #555;
+  background: #fafafa;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.clientLogo:hover {
+  border-color: #e91e8c;
+  box-shadow: 0 2px 10px rgba(233, 30, 140, 0.1);
+}
+
+@media (max-width: 900px) {
+  .clientsSection {
+    padding: 40px 24px;
+  }
+}
