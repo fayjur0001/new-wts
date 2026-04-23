@@ -1,0 +1,48 @@
+/* ExperienceList.module.css */
+
+.wrapper {
+  padding: 16px 16px 0;
+}
+
+.heading {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #111;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin: 0 0 10px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid #f0a500;
+  display: inline-block;
+  font-family: 'Georgia', serif;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  padding: 8px 0;
+  border-bottom: 1px dashed #e0e0e0;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.role {
+  display: block;
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: #222;
+  line-height: 1.4;
+}
+
+.period {
+  display: block;
+  font-size: 0.68rem;
+  color: #888;
+  margin-top: 2px;
+}

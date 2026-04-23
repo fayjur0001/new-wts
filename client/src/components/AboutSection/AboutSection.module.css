@@ -1,0 +1,169 @@
+.aboutSection {
+  background-color: #e9e9e9;
+  min-height: 100vh;
+  padding: 30px 0;
+}
+
+.wrapper {
+  display: flex;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 250px;
+  background-color: #efefef;
+  padding-bottom: 20px;
+  border-right: 1px solid #dcdcdc;
+}
+
+/* PHOTO */
+.photoBox {
+  padding: 12px;
+}
+
+.photoPlaceholder {
+  width: 100%;
+  height: 260px;
+  background-color: #ccc;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+.photoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 3px solid #b30000;
+}
+
+.photoCaption {
+  font-size: 10px;
+  text-align: center;
+  margin-top: 5px;
+  color: #666;
+}
+
+/* NAME */
+.sidebarName {
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 5px;
+}
+
+.sidebarRole {
+  font-size: 10px;
+  text-align: center;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+/* HR */
+.hr {
+  border: none;
+  border-top: 1px solid #dcdcdc;
+  margin: 10px 15px;
+}
+
+/* BLOCK */
+.sideBlock {
+  padding: 0 15px;
+}
+
+.sideBlockTitle {
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+/* ENTRY */
+.sideEntry {
+  margin-bottom: 6px;
+}
+
+.sideEntryTitle {
+  font-size: 10px;
+  color: #333;
+}
+
+.sideEntryPeriod {
+  font-size: 9px;
+  color: #888;
+}
+
+/* CONTACT */
+.contactLine {
+  font-size: 10px;
+  margin-bottom: 4px;
+}
+
+.contactLink {
+  color: #2a6f7f;
+  text-decoration: none;
+}
+
+/* BUTTON */
+.resumeBtn {
+  display: inline-block;
+  background-color: #d9f0f5;
+  color: #2a6f7f;
+  border-radius: 20px;
+  font-size: 9px;
+  padding: 6px 12px;
+  border: 1px solid #bcdde5;
+  margin-top: 5px;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 20px 25px;
+}
+
+/* TITLE */
+.mainName {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* TAGLINE */
+.tagline {
+  font-size: 11px;
+  font-style: italic;
+  color: #555;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.bioContent p {
+  font-size: 11px;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+/* SKILLS */
+.skillsLabel {
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.skillsList {
+  list-style: none;
+  padding: 0;
+}
+
+.skillsItem {
+  font-size: 11px;
+  display: flex;
+  gap: 5px;
+}
+
+.checkMark {
+  font-size: 10px;
+}

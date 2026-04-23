@@ -1,0 +1,89 @@
+/* AboutSection.module.css */
+
+.section {
+  background: #fff;
+  padding: 48px 0 64px;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Section header */
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111;
+  font-family: 'Georgia', serif;
+  letter-spacing: 1px;
+  margin: 0 0 10px;
+}
+
+.titleBar {
+  width: 60px;
+  height: 3px;
+  background: #f0a500;
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+/* Two-column grid */
+.grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* Sidebar sticky */
+.sidebar {
+  position: sticky;
+  top: 72px;
+  background: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.content {
+  min-width: 0; /* prevent overflow in grid */
+}
+
+/* ── Responsive ── */
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 240px 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+  }
+
+  .sectionTitle {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 28px 0 40px;
+  }
+
+  .sectionTitle {
+    font-size: 1.3rem;
+  }
+}

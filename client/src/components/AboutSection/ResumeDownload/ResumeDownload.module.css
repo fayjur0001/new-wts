@@ -1,0 +1,46 @@
+/* ResumeDownload.module.css */
+
+.wrapper {
+  padding: 16px 16px 20px;
+}
+
+.heading {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #111;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin: 0 0 10px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid #f0a500;
+  display: inline-block;
+  font-family: 'Georgia', serif;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #f0a500;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 9px 18px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn:hover {
+  background: #d4920a;
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.icon {
+  font-size: 0.8rem;
+}
