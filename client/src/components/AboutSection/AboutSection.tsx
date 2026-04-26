@@ -36,36 +36,32 @@ export default function AboutSection() {
   ];
 
   return (
-    <section className={styles.aboutSection}>
-      <div className={styles.wrapper}>
+    <section className={styles.page}>
+      <div className={styles.layout}>
 
         {/* ── SIDEBAR ── */}
         <aside className={styles.sidebar}>
 
-          {/* Photo — square, no border-radius */}
-          <div className={styles.photoBox}>
-            <div className={styles.photoPlaceholder}>
-              <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" className={styles.photoSvg}>
-                <circle cx="40" cy="28" r="16" stroke="#b0b0b0" strokeWidth="2" />
-                <path d="M8 74c0-17.673 14.327-32 32-32s32 14.327 32 32" stroke="#b0b0b0" strokeWidth="2" strokeLinecap="round" />
-              </svg>
-            </div>
-            <p className={styles.photoCaption}>Tareque Yousuf</p>
+          {/* Photo placeholder — replace with <Image> from next/image */}
+          <div className={styles.photo}>
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" className={styles.photoSvg}>
+              <circle cx="50" cy="36" r="20" stroke="#aaa" strokeWidth="2" fill="none" />
+              <path d="M10 95c0-22.091 17.909-40 40-40s40 17.909 40 40" stroke="#aaa" strokeWidth="2" fill="none" strokeLinecap="round" />
+            </svg>
           </div>
 
-          {/* Name & Role */}
           <h2 className={styles.sidebarName}>MD TAREQUE YOUSUF</h2>
           <p className={styles.sidebarRole}>Professional Web Designer &amp; Developer</p>
 
           <hr className={styles.hr} />
 
           {/* Experiences */}
-          <div className={styles.sideBlock}>
-            <h3 className={styles.sideBlockTitle}>Experiences</h3>
+          <div className={styles.block}>
+            <h3 className={styles.blockTitle}>Experiences</h3>
             {experiences.map((e, i) => (
-              <div key={i} className={styles.sideEntry}>
-                <span className={styles.sideEntryTitle}>{e.title}</span>
-                <span className={styles.sideEntryPeriod}>{e.period}</span>
+              <div key={i} className={styles.entry}>
+                <span className={styles.entryTitle}>{e.title}</span>
+                <span className={styles.entryPeriod}>{e.period}</span>
               </div>
             ))}
           </div>
@@ -73,12 +69,12 @@ export default function AboutSection() {
           <hr className={styles.hr} />
 
           {/* Certifications */}
-          <div className={styles.sideBlock}>
-            <h3 className={styles.sideBlockTitle}>Certifications</h3>
+          <div className={styles.block}>
+            <h3 className={styles.blockTitle}>Certifications</h3>
             {certifications.map((c, i) => (
-              <div key={i} className={styles.sideEntry}>
-                <span className={styles.sideEntryTitle}>{c.title}</span>
-                <span className={styles.sideEntryPeriod}>{c.period}</span>
+              <div key={i} className={styles.entry}>
+                <span className={styles.entryTitle}>{c.title}</span>
+                <span className={styles.entryPeriod}>{c.period}</span>
               </div>
             ))}
           </div>
@@ -86,17 +82,17 @@ export default function AboutSection() {
           <hr className={styles.hr} />
 
           {/* Contact */}
-          <div className={styles.sideBlock}>
-            <h3 className={styles.sideBlockTitle}>Contact</h3>
+          <div className={styles.block}>
+            <h3 className={styles.blockTitle}>Contact</h3>
             <p className={styles.contactLine}>
-              <strong>WhatsApp: </strong>
-              <a href="https://tvinteractive.com" className={styles.contactLink} target="_blank" rel="noopener noreferrer">
+              <span className={styles.contactLabel}>WhatsApp: </span>
+              <a href="https://tvinteractive.com" className={styles.link} target="_blank" rel="noopener noreferrer">
                 Tareque Yousuf
               </a>
             </p>
             <p className={styles.contactLine}>
-              <strong>Email: </strong>
-              <a href="mailto:projects@tvinteractive.com" className={styles.contactLink}>
+              <span className={styles.contactLabel}>Email: </span>
+              <a href="mailto:projects@tvinteractive.com" className={styles.link}>
                 projects@tvinteractive.com
               </a>
             </p>
@@ -105,8 +101,8 @@ export default function AboutSection() {
           <hr className={styles.hr} />
 
           {/* Resume */}
-          <div className={styles.sideBlock}>
-            <h3 className={styles.sideBlockTitle}>My Resume</h3>
+          <div className={styles.block}>
+            <h3 className={styles.blockTitle}>My Resume</h3>
             <a href="#" className={styles.resumeBtn}>DOWNLOAD RESUME</a>
           </div>
 
@@ -114,6 +110,7 @@ export default function AboutSection() {
 
         {/* ── MAIN ── */}
         <main className={styles.main}>
+
           <h1 className={styles.mainName}>MD TAREQUE YOUSUF</h1>
 
           <p className={styles.tagline}>
@@ -121,7 +118,7 @@ export default function AboutSection() {
             <strong>400+ projects</strong>, and worked with hundreds of clients worldwide.
           </p>
 
-          <div className={styles.bioContent}>
+          <div className={styles.bio}>
             <p>Hi there,</p>
 
             <p>
@@ -148,9 +145,9 @@ export default function AboutSection() {
             <p>
               I work on different websites like{' '}
               <strong>
-                eCommerce, real estate, fitness, gym, blog, business, educational, food, restaurant, bar, drop
-                shipping, medical, amazon affiliate, modern portfolio, photographer portfolio, tattoo parlor,
-                plumbing
+                eCommerce, real estate, fitness, gym, blog, business, educational, food, restaurant, bar,
+                drop shipping, medical, amazon affiliate, modern portfolio, photographer portfolio, tattoo
+                parlor, plumbing
               </strong>
               , and others. And I can easily cover almost any field professionally and bring out the best
               possible output.
@@ -172,32 +169,32 @@ export default function AboutSection() {
             <p>
               On top of all that, I&apos;ve comprehensive and working knowledge of web-based programming
               languages like HTML, CSS, jQuery, JavaScript, Php, MySQL &amp; CMS-based website design and
-              development. Always keeping up to date with current and emerging web technologies through relevant
-              blogs, Publications, and events.
+              development. Always keeping up to date with current and emerging web technologies through
+              relevant blogs, Publications, and events.
             </p>
 
             <p>
-              I&apos;m <strong>highly experienced</strong> in customizing WordPress-based themes, plugins, and
-              add-ons. I can work with any page builder application like WPBakery Page Builder, Elementor and
-              others. Fluent working in GoDaddy, Bluehost, NameCheap, etc based web application dashboard. My
-              expertise also includes working in cPanel, Google, Bing search console, and related fields. Not
-              to mention, I have a pretty good understanding and knowledge of Digital marketing, SEO, and
-              affiliate marketing.
+              I&apos;m <strong>highly experienced</strong> in customizing WordPress-based themes, plugins,
+              and add-ons. I can work with any page builder application like WPBakery Page Builder, Elementor
+              and others. Fluent working in GoDaddy, Bluehost, NameCheap, etc based web application
+              dashboard. My expertise also includes working in cPanel, Google, Bing search console, and
+              related fields. Not to mention, I have a pretty good understanding and knowledge of Digital
+              marketing, SEO, and affiliate marketing.
             </p>
 
-            <p className={styles.skillsLabel}>Few more points that I&apos;m best at:</p>
+            <p>Few more points that I&apos;m best at:</p>
             <ul className={styles.skillsList}>
               {skills.map((s, i) => (
                 <li key={i} className={styles.skillsItem}>
-                  <span className={styles.checkMark}>✓</span>
-                  {s}
+                  <span className={styles.check}>✓</span>
+                  <span>{s}</span>
                 </li>
               ))}
             </ul>
 
             <p>
-              I am a pretty good graphic designer and have a working knowledge of adobe-based applications like
-              Adobe Photoshop, Adobe Illustrator, etc. Experienced in Designing web-based Logos, Icons,
+              I am a pretty good graphic designer and have a working knowledge of adobe-based applications
+              like Adobe Photoshop, Adobe Illustrator, etc. Experienced in Designing web-based Logos, Icons,
               Banners, and website-related graphics.
             </p>
 
@@ -216,8 +213,8 @@ export default function AboutSection() {
             </p>
 
             <p>
-              I have been doing YouTube video tutorials for the audience who wants to learn website design and
-              development. The channel is based in Bangladesh for now. I&apos;m planning to expand
+              I have been doing YouTube video tutorials for the audience who wants to learn website design
+              and development. The channel is based in Bangladesh for now. I&apos;m planning to expand
               internationally in the next couple of years.
             </p>
 
@@ -227,8 +224,8 @@ export default function AboutSection() {
               really hope we&apos;ll get in touch shortly and get to work on many projects.
             </p>
           </div>
-        </main>
 
+        </main>
       </div>
     </section>
   );
