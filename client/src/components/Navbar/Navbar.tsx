@@ -42,10 +42,18 @@ export default function Navbar() {
         ))}
       </ul>
 
-      {/* Desktop CTA */}
-      <Link href="/discuss" className={styles.ctaBtn}>
-        DISCUSS A PROJECT
-      </Link>
+      {/* Desktop right side: Auth buttons + CTA */}
+      <div className={styles.desktopActions}>
+        <Link href="/login" className={styles.loginBtn}>
+          LOGIN
+        </Link>
+        <Link href="/register" className={styles.registerBtn}>
+          REGISTER
+        </Link>
+        <Link href="/discuss" className={styles.ctaBtn}>
+          DISCUSS A PROJECT
+        </Link>
+      </div>
 
       {/* Hamburger button — mobile only */}
       <button
@@ -76,6 +84,25 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
+
+          {/* Mobile auth buttons */}
+          <div className={styles.mobileAuthRow}>
+            <Link
+              href="/login"
+              className={styles.mobileLoginBtn}
+              onClick={() => setMenuOpen(false)}
+            >
+              LOGIN
+            </Link>
+            <Link
+              href="/register"
+              className={styles.mobileRegisterBtn}
+              onClick={() => setMenuOpen(false)}
+            >
+              REGISTER
+            </Link>
+          </div>
+
           <Link
             href="/discuss"
             className={styles.mobileCta}
